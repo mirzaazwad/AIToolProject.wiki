@@ -1,0 +1,3 @@
+- [OpenAI API Documentation](https://platform.openai.com/docs/overview)
+- [Gemini API Documentation](https://ai.google.dev/gemini-api/docs)
+- [Sonarqube Documentation](https://docs.sonarsource.com/sonarqube-server/10.8/)
